@@ -14,3 +14,7 @@ rojo build -o module.rbxm
 Then use the module.rbxm and import it into your studio game instance.
 
 Insert the imported module in ```game.ReplicatedStorage```.
+
+# Usage
+
+For details on how to use this module in your game, refer to [Functionality](https://github.com/TheTryph/Roblox-Dynamic-Weather-Module/wiki/Functionality#functionality)
