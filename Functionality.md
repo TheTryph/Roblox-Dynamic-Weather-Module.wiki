@@ -7,3 +7,6 @@ This is the main function of the module. Allows you to create clouds of these ty
 cloudTypeName:
 ```SmallCloud``` ```Storm``` ```Clouds``` ```Fog``` ```HugeCloud``` ```SuperCell```(incomplete)
 
+## Creating your own types of clouds
+
+TODO
